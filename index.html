@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><title>Gym</title><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Gym"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#03060d"><meta name="robots" content="noindex"><link rel="stylesheet" href="app.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script></head><body>
+<div id="stage"><div id="wait"><i></i>Waking up your 3D body</div>
+<div class="hud" id="nm"><b></b><span></span></div>
+<svg id="cl"><path/><circle r="4"/></svg><div id="ct"></div>
+<div id="clock" hidden><b id="rs"></b><span id="rn"></span><div><button data-a="less">−15</button><button data-a="more">+15</button><button data-a="skip" class="on">Skip</button></div></div>
+<div class="hud" id="tools"><button data-a="xray" aria-pressed="false">X-ray</button><button data-a="slow" aria-pressed="false">Slow</button></div>
+<div id="up" aria-live="polite"><b></b><span></span></div></div>
+<main id="pane"></main>
+<nav id="tabs"><button data-t="today">Today</button><button data-t="train">Train</button><button data-t="progress">Progress</button><button data-t="fuel">Fuel</button></nav>
+<div id="sheet" hidden></div><div id="toast" aria-live="polite"></div>
+<script type="module" src="app.js"></script></body></html>
