@@ -50,3 +50,10 @@ select{background-image:linear-gradient(45deg,transparent 50%,var(--hi) 50%),lin
 #pc button{overflow-wrap:anywhere}.bar[hidden]{display:none}
 .tip{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:start;min-height:44px}.tip button{color:var(--hi);font-size:14px;padding:6px 12px}
 .tipbox{background:var(--bg);padding:12px 14px;display:grid;gap:4px;border-left:3px solid var(--b)}.tipbox b{font-size:17px;line-height:1.25}.src{display:flex;flex-wrap:wrap;gap:4px 16px}.src a{color:var(--hi);font-size:14px;min-height:36px;display:inline-flex;align-items:center}.cue{margin:0;padding-left:24px;display:grid;gap:10px;font-size:18px}.cue li::marker{color:var(--hi);font-weight:700}
+
+/* small 3D area: name and rest timer on the left, body on the right */
+#stage.mini{height:calc(var(--st) + max(164px,22dvh))}#stage.mini.big{height:calc(var(--st) + 34dvh)}.kb #stage.mini{height:calc(var(--st) + 84px)}
+.mini:not(.big) #nm{right:112px}.mini:not(.big) #nm b{font-size:clamp(17px,5.5vw,21px);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.mini:has(#clock:not([hidden])) #nm span{display:none}.mini:not(.big) #nm span{font-size:14px}
+.mini #tools{top:calc(var(--st) + 8px);bottom:auto;left:auto}.mini #tools [data-a=xray],.mini #tools [data-a=slow]{display:none}
+.mini #clock{right:var(--g);display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;align-items:center}.mini #clock b{font-size:36px}.mini #clock span{margin:0;font-size:14px;line-height:1.15;max-width:120px}.mini #clock div{grid-column:1/-1}.mini #ct{font-size:14px;padding:4px 10px}.mini #ct b{font-size:16px}
+#stage:not(.mini):has(#clock:not([hidden])) #tools{flex-direction:column;align-items:flex-end;left:auto}#stage:not(.mini) #clock{max-width:calc(100% - 132px)}
